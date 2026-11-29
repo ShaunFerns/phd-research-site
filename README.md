@@ -1,34 +1,42 @@
 # PhD Research Site
 
-This repository hosts a public-facing overview of Shaun Ferns' PhD research on learner-centredness as institutional enactment in Irish higher education.
+Public-facing overview of Shaun Ferns' PhD research, *From Policy Commitment to Institutional Enactment: Learner-Centredness in Irish Higher Education*.
 
 ## Live site
 
-[Open the PhD research site](https://shaunferns.github.io/phd-research-site/)
+- [Research overview](https://shaunferns.github.io/phd-research-site/)
+- [Ongoing research presentation](https://shaunferns.github.io/phd-research-site/presentation.html)
+- [December 2026 research discussion](https://shaunferns.github.io/phd-research-site/discussion-december-2026.html)
 
-[Open the reveal.js presentation](https://shaunferns.github.io/phd-research-site/presentation.html)
+## Current public status — 29 November 2026
 
-## Current public status — November 2026
+Year 1 brings together three complementary evidence strands:
 
-The project is in its first-year evidence-building phase. Current work includes:
+- Exploratory literature review through Lens.org and thematic reading.
+- JBI-aligned scoping review, with PRISMA-ScR reporting planned: 19,937 initially identified records, 7,776 prepared for screening and a 50-record calibration pilot.
+- Longitudinal public-document corpus: 313 registered resources, covering 17 Republic of Ireland institutions, two Northern Ireland comparators and 12 Technological University predecessor branches.
 
-- a JBI-guided scoping review reported using PRISMA-ScR;
-- a longitudinal public-document corpus across Irish higher education institutions, sectors and organisational transitions;
-- development of the analytical and methodological basis for later comparative case-study research;
-- development of an analytic documentary in the later practice-based phase, informed by substantive analytical and empirical findings.
+Policy enactment is the principal theoretical lens. Ecological perspectives, sensemaking and entangled pedagogy are complementary perspectives under exploration. Emerging analytical work considers conceptual, participatory, enactment and experiential gaps across educational levels.
 
-The public site records selected research progress only. Detailed protocols, search histories, screening records, methodological memos, supervision materials and research data are maintained separately in a private version-controlled workspace.
+Year 2 focuses on methodological refinement, ethics and access, ahead of later comparative case-study research and the proposed practice-based documentary strand. Academic advising and SPADE (Student-Partnered Academic Advising Developmental Evaluation) are complementary researcher-development activities, separate from the doctoral evidence base.
 
-## Site structure
+## Site structure and design
 
-- `index.html` — landing page and research overview
-- `presentation.html` — reveal.js progress presentation
-- `assets/site.css` — shared styling
+| File | Purpose |
+| --- | --- |
+| `index.html` | Public research overview |
+| `presentation.html` | Living research narrative, updated as research develops |
+| `discussion-december-2026.html` | Dated, discussion-focused research presentation |
+| `assets/site.css` | Shared base styling |
+
+The homepage and ongoing presentation share an academic editorial identity: serif headings, Roboto supporting text, ivory, forest teal, sage and copper, open layouts and bespoke graphics. The December discussion presentation retains a distinct visual identity. Both presentations use Reveal.js and draw on Mayer's multimedia learning principles, including coherence, signalling, segmenting and spatial contiguity.
 
 ## Public-facing boundary
 
-This repository should not contain formal ethics documentation, participant data, privileged institutional records, supervision notes or licensed research datasets.
+The site records selected research progress and emerging ideas, not established empirical findings. Detailed protocols, search histories, screening records, methodological memos, supervision materials and research data are maintained separately in a private version-controlled workspace. This repository should not contain formal ethics documentation, participant data, privileged institutional records, supervision notes or licensed research datasets.
+
+This is a personal academic research site, not an official TU Dublin publication.
 
 ## GitHub Pages
 
-The site is published through GitHub Pages from the `main` branch root.
+Published through GitHub Pages from the `main` branch root.

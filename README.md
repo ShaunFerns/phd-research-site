@@ -6,9 +6,10 @@ Public-facing overview of Shaun Ferns' PhD research, *From Policy Commitment to 
 
 - [Research overview](https://shaunferns.github.io/phd-research-site/)
 - [Ongoing research presentation](https://shaunferns.github.io/phd-research-site/presentation.html)
+- [Research update archive](https://shaunferns.github.io/phd-research-site/updates.html)
 - [December 2026 research discussion](https://shaunferns.github.io/phd-research-site/discussion-december-2026.html)
 
-## Current public status — 29 November 2026
+## Evidence-base snapshot — 29 November 2026
 
 Year 1 brings together three complementary evidence strands:
 
@@ -25,11 +26,17 @@ Year 2 focuses on methodological refinement, ethics and access, ahead of later c
 | File | Purpose |
 | --- | --- |
 | `index.html` | Public research overview |
-| `presentation.html` | Living research narrative, updated as research develops |
+| `presentation.html` | Standalone living overview of the whole PhD for short-notice presentations; detailed supporting slides retained |
+| `updates.html` | Chronological archive of dated monthly research presentations |
 | `discussion-december-2026.html` | Dated, discussion-focused research presentation |
-| `assets/site.css` | Shared base styling |
+| `assets/site.css` | Presentation base styling |
+| `assets/portfolio.css` | Public website and update archive styling |
 
-The homepage and ongoing presentation share an academic editorial identity: serif headings, Roboto supporting text, ivory, forest teal, sage and copper, open layouts and bespoke graphics. The December discussion presentation retains a distinct visual identity. Both presentations use Reveal.js and draw on Mayer's multimedia learning principles, including coherence, signalling, segmenting and spatial contiguity.
+The public website and main presentation adopt the December presentation's visual language: blue headings, warm neutral backgrounds and restrained blue, green, ochre and purple panels. The December discussion remains a dated snapshot. Both presentations use Reveal.js and draw on Mayer's multimedia learning principles, including coherence, signalling, segmenting and spatial contiguity.
+
+## Maintenance workflow
+
+The homepage is the authoritative living public overview. The main presentation is the ready-to-deliver whole-PhD narrative, not a second detailed progress report. Monthly updates are separate dated presentations: January 2027 should build on December 2026 without overwriting it. Add each completed update to `updates.html` and refresh the homepage latest-update link. Do not invent progress or publish private supervisory actions. Preserve historical slide links, particularly December's link to slide 11 of the main presentation; if restructuring later, provide a stable historical destination. Review current figures against the private workspace before refreshing public metrics. The researcher focuses on monthly intellectual and methodological developments; website maintenance should remain lightweight.
 
 ## Public-facing boundary
 

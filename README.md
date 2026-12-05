@@ -25,6 +25,10 @@ Year 2 focuses on methodological refinement, ethics and access, ahead of later c
 
 | File | Purpose |
 | --- | --- |
+| `research-design.html` | Methodology, theoretical framing, positionality, timeline and ethics |
+| `workstreams.html` | Evidence strands and progress |
+| `emerging-thinking.html` | Developing conceptual and analytical scaffold |
+| `outputs.html` | Planned analytical contributions |
 | `index.html` | Public research overview |
 | `presentation.html` | Standalone living overview of the whole PhD for short-notice presentations; detailed supporting slides retained |
 | `updates.html` | Chronological archive of dated monthly research presentations |

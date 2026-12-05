@@ -28,7 +28,7 @@ Year 2 focuses on methodological refinement, ethics and access, ahead of later c
 | `research-design.html` | Methodology, theoretical framing, positionality, timeline and ethics |
 | `workstreams.html` | Evidence strands and progress |
 | `emerging-thinking.html` | Developing conceptual and analytical scaffold |
-| `outputs.html` | Planned analytical contributions |
+| `outputs.html` | Legacy redirect to intended contributions within research design; no public outputs section until outputs exist |
 | `index.html` | Public research overview |
 | `presentation.html` | Standalone living overview of the whole PhD for short-notice presentations; detailed supporting slides retained |
 | `updates.html` | Chronological archive of dated monthly research presentations |
